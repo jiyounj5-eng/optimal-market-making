@@ -190,6 +190,9 @@ Following a Colab session restart and full notebook execution, all 13 selected r
 
 Independent reproduction on another machine has not yet been tested.
 
+Large simulation output files may be stored in compressed GZIP (.gz) format to accommodate GitHub's file-size restrictions. Compressed CSV files can be read directly using pandas.read_csv() or decompressed to recover the original files without data loss.
+
+The notebook's reference-comparison and packaging cells are specific to the original Google Colab workflow. New users should generate their own reference outputs before repeating the reproducibility test and may skip the interactive publication cells.
 ## 10. Limitations
 
 - All market environments are simulated.
