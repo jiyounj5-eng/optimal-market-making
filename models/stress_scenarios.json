@@ -1,0 +1,338 @@
+[
+    {
+        "name": "Reference",
+        "market_config": {
+            "S0": 100.0,
+            "T": 1.0,
+            "N": 1000,
+            "mu": 0.0,
+            "sigma": 2.0,
+            "A": 20.0,
+            "k": 5.0,
+            "gamma": 0.1,
+            "fee": 0.005,
+            "liquidation_cost": 0.02,
+            "narrow_delta": 0.05,
+            "inventory_skew": 0.04
+        },
+        "information_config": {
+            "signal_reversion": 5.0,
+            "signal_volatility": 3.1622776601683795,
+            "directional_drift": 1.5,
+            "flow_sensitivity": 0.5,
+            "signal_cap": 3.0
+        }
+    },
+    {
+        "name": "No Information",
+        "market_config": {
+            "S0": 100.0,
+            "T": 1.0,
+            "N": 1000,
+            "mu": 0.0,
+            "sigma": 2.0,
+            "A": 20.0,
+            "k": 5.0,
+            "gamma": 0.1,
+            "fee": 0.005,
+            "liquidation_cost": 0.02,
+            "narrow_delta": 0.05,
+            "inventory_skew": 0.04
+        },
+        "information_config": {
+            "signal_reversion": 5.0,
+            "signal_volatility": 3.1622776601683795,
+            "directional_drift": 0,
+            "flow_sensitivity": 0,
+            "signal_cap": 3.0
+        }
+    },
+    {
+        "name": "Weak Information",
+        "market_config": {
+            "S0": 100.0,
+            "T": 1.0,
+            "N": 1000,
+            "mu": 0.0,
+            "sigma": 2.0,
+            "A": 20.0,
+            "k": 5.0,
+            "gamma": 0.1,
+            "fee": 0.005,
+            "liquidation_cost": 0.02,
+            "narrow_delta": 0.05,
+            "inventory_skew": 0.04
+        },
+        "information_config": {
+            "signal_reversion": 5.0,
+            "signal_volatility": 3.1622776601683795,
+            "directional_drift": 0.75,
+            "flow_sensitivity": 0.25,
+            "signal_cap": 3.0
+        }
+    },
+    {
+        "name": "Strong Information",
+        "market_config": {
+            "S0": 100.0,
+            "T": 1.0,
+            "N": 1000,
+            "mu": 0.0,
+            "sigma": 2.0,
+            "A": 20.0,
+            "k": 5.0,
+            "gamma": 0.1,
+            "fee": 0.005,
+            "liquidation_cost": 0.02,
+            "narrow_delta": 0.05,
+            "inventory_skew": 0.04
+        },
+        "information_config": {
+            "signal_reversion": 5.0,
+            "signal_volatility": 3.1622776601683795,
+            "directional_drift": 3.0,
+            "flow_sensitivity": 1.0,
+            "signal_cap": 3.0
+        }
+    },
+    {
+        "name": "High Volatility",
+        "market_config": {
+            "S0": 100.0,
+            "T": 1.0,
+            "N": 1000,
+            "mu": 0.0,
+            "sigma": 4.0,
+            "A": 20.0,
+            "k": 5.0,
+            "gamma": 0.1,
+            "fee": 0.005,
+            "liquidation_cost": 0.02,
+            "narrow_delta": 0.05,
+            "inventory_skew": 0.04
+        },
+        "information_config": {
+            "signal_reversion": 5.0,
+            "signal_volatility": 3.1622776601683795,
+            "directional_drift": 1.5,
+            "flow_sensitivity": 0.5,
+            "signal_cap": 3.0
+        }
+    },
+    {
+        "name": "Low Volatility",
+        "market_config": {
+            "S0": 100.0,
+            "T": 1.0,
+            "N": 1000,
+            "mu": 0.0,
+            "sigma": 1.0,
+            "A": 20.0,
+            "k": 5.0,
+            "gamma": 0.1,
+            "fee": 0.005,
+            "liquidation_cost": 0.02,
+            "narrow_delta": 0.05,
+            "inventory_skew": 0.04
+        },
+        "information_config": {
+            "signal_reversion": 5.0,
+            "signal_volatility": 3.1622776601683795,
+            "directional_drift": 1.5,
+            "flow_sensitivity": 0.5,
+            "signal_cap": 3.0
+        }
+    },
+    {
+        "name": "Low Liquidity",
+        "market_config": {
+            "S0": 100.0,
+            "T": 1.0,
+            "N": 1000,
+            "mu": 0.0,
+            "sigma": 2.0,
+            "A": 10.0,
+            "k": 5.0,
+            "gamma": 0.1,
+            "fee": 0.005,
+            "liquidation_cost": 0.02,
+            "narrow_delta": 0.05,
+            "inventory_skew": 0.04
+        },
+        "information_config": {
+            "signal_reversion": 5.0,
+            "signal_volatility": 3.1622776601683795,
+            "directional_drift": 1.5,
+            "flow_sensitivity": 0.5,
+            "signal_cap": 3.0
+        }
+    },
+    {
+        "name": "High Liquidity",
+        "market_config": {
+            "S0": 100.0,
+            "T": 1.0,
+            "N": 1000,
+            "mu": 0.0,
+            "sigma": 2.0,
+            "A": 40.0,
+            "k": 5.0,
+            "gamma": 0.1,
+            "fee": 0.005,
+            "liquidation_cost": 0.02,
+            "narrow_delta": 0.05,
+            "inventory_skew": 0.04
+        },
+        "information_config": {
+            "signal_reversion": 5.0,
+            "signal_volatility": 3.1622776601683795,
+            "directional_drift": 1.5,
+            "flow_sensitivity": 0.5,
+            "signal_cap": 3.0
+        }
+    },
+    {
+        "name": "High Trading Costs",
+        "market_config": {
+            "S0": 100.0,
+            "T": 1.0,
+            "N": 1000,
+            "mu": 0.0,
+            "sigma": 2.0,
+            "A": 20.0,
+            "k": 5.0,
+            "gamma": 0.1,
+            "fee": 0.02,
+            "liquidation_cost": 0.02,
+            "narrow_delta": 0.05,
+            "inventory_skew": 0.04
+        },
+        "information_config": {
+            "signal_reversion": 5.0,
+            "signal_volatility": 3.1622776601683795,
+            "directional_drift": 1.5,
+            "flow_sensitivity": 0.5,
+            "signal_cap": 3.0
+        }
+    },
+    {
+        "name": "Expensive Liquidation",
+        "market_config": {
+            "S0": 100.0,
+            "T": 1.0,
+            "N": 1000,
+            "mu": 0.0,
+            "sigma": 2.0,
+            "A": 20.0,
+            "k": 5.0,
+            "gamma": 0.1,
+            "fee": 0.005,
+            "liquidation_cost": 0.1,
+            "narrow_delta": 0.05,
+            "inventory_skew": 0.04
+        },
+        "information_config": {
+            "signal_reversion": 5.0,
+            "signal_volatility": 3.1622776601683795,
+            "directional_drift": 1.5,
+            "flow_sensitivity": 0.5,
+            "signal_cap": 3.0
+        }
+    },
+    {
+        "name": "Fast Signal Decay",
+        "market_config": {
+            "S0": 100.0,
+            "T": 1.0,
+            "N": 1000,
+            "mu": 0.0,
+            "sigma": 2.0,
+            "A": 20.0,
+            "k": 5.0,
+            "gamma": 0.1,
+            "fee": 0.005,
+            "liquidation_cost": 0.02,
+            "narrow_delta": 0.05,
+            "inventory_skew": 0.04
+        },
+        "information_config": {
+            "signal_reversion": 10.0,
+            "signal_volatility": 4.47213595499958,
+            "directional_drift": 1.5,
+            "flow_sensitivity": 0.5,
+            "signal_cap": 3.0
+        }
+    },
+    {
+        "name": "Slow Signal Decay",
+        "market_config": {
+            "S0": 100.0,
+            "T": 1.0,
+            "N": 1000,
+            "mu": 0.0,
+            "sigma": 2.0,
+            "A": 20.0,
+            "k": 5.0,
+            "gamma": 0.1,
+            "fee": 0.005,
+            "liquidation_cost": 0.02,
+            "narrow_delta": 0.05,
+            "inventory_skew": 0.04
+        },
+        "information_config": {
+            "signal_reversion": 2.0,
+            "signal_volatility": 2.0,
+            "directional_drift": 1.5,
+            "flow_sensitivity": 0.5,
+            "signal_cap": 3.0
+        }
+    },
+    {
+        "name": "Combined Stress",
+        "market_config": {
+            "S0": 100.0,
+            "T": 1.0,
+            "N": 1000,
+            "mu": 0.0,
+            "sigma": 4.0,
+            "A": 10.0,
+            "k": 5.0,
+            "gamma": 0.1,
+            "fee": 0.02,
+            "liquidation_cost": 0.1,
+            "narrow_delta": 0.05,
+            "inventory_skew": 0.04
+        },
+        "information_config": {
+            "signal_reversion": 5.0,
+            "signal_volatility": 3.1622776601683795,
+            "directional_drift": 3.0,
+            "flow_sensitivity": 1.0,
+            "signal_cap": 3.0
+        }
+    },
+    {
+        "name": "Misleading Signal",
+        "market_config": {
+            "S0": 100.0,
+            "T": 1.0,
+            "N": 1000,
+            "mu": 0.0,
+            "sigma": 2.0,
+            "A": 20.0,
+            "k": 5.0,
+            "gamma": 0.1,
+            "fee": 0.005,
+            "liquidation_cost": 0.02,
+            "narrow_delta": 0.05,
+            "inventory_skew": 0.04
+        },
+        "information_config": {
+            "signal_reversion": 5.0,
+            "signal_volatility": 3.1622776601683795,
+            "directional_drift": -1.5,
+            "flow_sensitivity": 0.5,
+            "signal_cap": 3.0
+        }
+    }
+]

@@ -1,0 +1,3 @@
+Metric,Estimate,Bootstrap CI lower,Bootstrap CI upper
+Mean P&L improvement,0.8638143804993755,0.801327757604351,0.9272507544003331
+Certainty equivalent improvement,1.0340231839713176,0.9614981993316589,1.1053395065803446

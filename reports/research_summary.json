@@ -1,0 +1,28 @@
+{
+    "project_title": "Stochastic Optimal Control for Market Making Under Adverse Selection",
+    "market_model": "Synthetic stochastic market simulation",
+    "hjb_inventory_states": 61,
+    "hjb_time_states": 1001,
+    "theoretical_ce": 2.368412507908883,
+    "simulated_ce": 2.363038707376841,
+    "hjb_relative_error_percent": 0.2268946188257844,
+    "selected_drift_weight": 0.5,
+    "selected_flow_weight": 0.5,
+    "adaptive_mean_pnl": 2.825902001485038,
+    "reference_mean_pnl": 1.962087620985662,
+    "mean_pnl_improvement_percent": 44.02527039365529,
+    "adaptive_certainty_equivalent": 2.4734645295755797,
+    "reference_certainty_equivalent": 1.439441345604262,
+    "ce_improvement_percent": 71.8350342741646,
+    "volatility_reduction_percent": 14.571467896929036,
+    "market_scenarios": 14,
+    "positive_ce_scenarios": 12,
+    "significant_positive_scenarios": 12,
+    "negative_ce_scenarios": [
+        "No Information",
+        "Misleading Signal"
+    ],
+    "bootstrap_replications": 2000,
+    "stress_strategy_path_evaluations": 420000,
+    "total_strategy_path_evaluations": 678000
+}

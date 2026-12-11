@@ -1,0 +1,8 @@
+{
+    "Python": "3.13.18",
+    "NumPy": "2.4.6",
+    "Pandas": "2.2.3",
+    "SciPy": "1.16.3",
+    "Matplotlib": "3.10.0",
+    "Random seed": 42
+}

@@ -1,0 +1,14 @@
+File,Status
+results/baseline_strategy_comparison.csv,MATCH
+results/hjb_boundary_convergence.csv,MATCH
+results/hjb_strategy_comparison.csv,MATCH
+results/hjb_value_validation.csv,MATCH
+results/adaptive_parameter_tuning.csv,MATCH
+results/adaptive_strategy_comparison.csv,MATCH
+results/adaptive_paired_comparison.csv,MATCH
+results/stress_strategy_comparison.csv,MATCH
+results/stress_adjusted_significance.csv,MATCH
+results/ablation_statistical_comparison.csv,MATCH
+results/time_step_convergence.csv,MATCH
+results/bootstrap_validation.csv,MATCH
+reports/research_summary.json,MATCH

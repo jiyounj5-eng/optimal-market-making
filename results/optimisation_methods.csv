@@ -1,0 +1,4 @@
+Method,Optimal quote distance,Optimal spread,Expected or estimated session edge
+Analytical,0.2,0.4,2.9430355293715387
+Numerical,0.2000002728383185,0.400000545676637,2.9430355293688
+Monte Carlo,0.2,0.4,2.9459080000000006

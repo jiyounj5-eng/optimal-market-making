@@ -1,0 +1,29 @@
+{
+    "drift_weight": 0.5,
+    "flow_weight": 0.5,
+    "tuning_paths": 3000,
+    "evaluation_paths": 10000,
+    "tuning_seed": 142,
+    "evaluation_seed": 242,
+    "market_config": {
+        "S0": 100.0,
+        "T": 1.0,
+        "N": 1000,
+        "mu": 0.0,
+        "sigma": 2.0,
+        "A": 20.0,
+        "k": 5.0,
+        "gamma": 0.1,
+        "fee": 0.005,
+        "liquidation_cost": 0.02,
+        "narrow_delta": 0.05,
+        "inventory_skew": 0.04
+    },
+    "information_config": {
+        "signal_reversion": 5.0,
+        "signal_volatility": 3.1622776601683795,
+        "directional_drift": 1.5,
+        "flow_sensitivity": 0.5,
+        "signal_cap": 3.0
+    }
+}
